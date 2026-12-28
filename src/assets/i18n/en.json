@@ -162,6 +162,24 @@
       "Category": "Research & Publications"
     },
     {
+    "Title": "Software Engineer Certificate",
+    "Description": "Completed Software Engineer Role Certificate From HackerRank",
+    "imgs": "assets/images/achievements/hackerrank.png",
+    "ghLink": "",
+    "demoLink": "https://www.hackerrank.com/certificates/1dd5f2ea78f4",
+    "Technologies": ["Problem Solving", "SQL", "REST API"],
+    "Category": "Programming Certifications"
+  },
+  {
+    "Title": "ReactJS Developer Certificate",
+    "Description": "Certified ReactJS Developer From Vskills",
+    "imgs": "assets/images/achievements/vskills.jpg",
+    "ghLink": "",
+    "demoLink": "https://www.vskills.in/certification/126586-reactjs-certification-akash-badone",
+    "Technologies": ["ReactJS", "JSX", "Components", "State & Props", "Hooks"],
+    "Category": "Programming Certifications"
+  },
+    {
       "Title": "JavaScript (Intermediate) Certificate",
       "Description": "Completed JavaScript (Intermediate) Certificate From HackerRank",
       "imgs": "assets/images/achievements/hackerrank.png",
