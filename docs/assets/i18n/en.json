@@ -173,7 +173,7 @@
   {
     "Title": "ReactJS Developer Certificate",
     "Description": "Certified ReactJS Developer From Vskills",
-    "imgs": "assets/images/achievements/vskills.png",
+    "imgs": "assets/images/achievements/vskills.jpg",
     "ghLink": "",
     "demoLink": "https://www.vskills.in/certification/126586-reactjs-certification-akash-badone",
     "Technologies": ["ReactJS", "JSX", "Components", "State & Props", "Hooks"],

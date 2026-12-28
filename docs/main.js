@@ -1618,6 +1618,7 @@ class MoreProyectsComponent {
     if (img.includes('ITDP.png')) return 100;
     if (img.includes('databricks.svg')) return 200;
     if (img.includes('claude.png')) return 180;
+    if (img.includes('vskills.jpg')) return 80;
     return 40;
   }
   groupAchievementsByCategory(achievements) {
